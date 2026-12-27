@@ -47,9 +47,18 @@ def generate_rows():
 
 def build_html() -> str:
     rows = []
+    previous_task = previous_period = None
     for row in generate_rows():
+        task = row[0]
+        period = task.split("_", 2)[1]
+        classes = [f"period-{period}"]
+        if previous_period is not None and period != previous_period:
+            classes.append("period-start")
+        elif previous_task is not None and task != previous_task:
+            classes.append("task-start")
         cells = "".join(f"<td>{value}</td>" for value in row)
-        rows.append(f"        <tr>{cells}</tr>")
+        rows.append(f'        <tr class="{" ".join(classes)}">{cells}</tr>')
+        previous_task, previous_period = task, period
     body = "\n".join(rows)
     return f"""<!doctype html>
 <html lang="ko">
@@ -64,13 +73,15 @@ def build_html() -> str:
     strong {{ color: #006c65; }}
     main {{ overflow-x: auto; }}
     table {{ width: 100%; border-collapse: collapse; white-space: nowrap; }}
-    th, td {{ padding: .65rem 1rem; text-align: left; }}
+    th, td {{ padding: .65rem 1rem; text-align: left; border: 1px solid #b7c7d4; }}
     th {{ background: #183348; color: white; }}
-    td:nth-child(n+3) {{ font-variant-numeric: tabular-nums; text-align: right; }}
-    tbody tr:nth-child(6n+1), tbody tr:nth-child(6n+2),
-    tbody tr:nth-child(6n+3) {{ background: #eff6fa; }}
-    tbody tr:nth-child(3n+1) {{ border-top: 2px solid #cadbe6; }}
-    tbody tr:hover {{ background: #d2f5ef; }}
+    th:nth-child(n+3), td:nth-child(n+3) {{ text-align: center; font-variant-numeric: tabular-nums; }}
+    .period-1ms {{ background: #eaf4ff; }}
+    .period-5ms {{ background: #e8f8ee; }}
+    .period-10ms {{ background: #f3edff; }}
+    .task-start td {{ border-top: 2px solid #849aaf; }}
+    .period-start td {{ border-top: 4px solid #405b74; }}
+    tbody tr:hover td {{ background: rgba(24, 51, 72, .06); }}
   </style>
 </head>
 <body>
