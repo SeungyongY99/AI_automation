@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>T1 Timing | Mock Data</title>
+  <style>
+    body { max-width: 1050px; margin: 3rem auto; padding: 0 1rem;
+            font: 16px/1.5 system-ui, sans-serif; color: #183348; }
+    p { color: #526478; }
+    strong { color: #006c65; }
+    main { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; white-space: nowrap; }
+    th, td { padding: .65rem 1rem; text-align: left; }
+    th { background: #183348; color: white; }
+    td:nth-child(n+3) { font-variant-numeric: tabular-nums; text-align: right; }
+    tbody tr:nth-child(6n+1), tbody tr:nth-child(6n+2),
+    tbody tr:nth-child(6n+3) { background: #eff6fa; }
+    tbody tr:nth-child(3n+1) { border-top: 2px solid #cadbe6; }
+    tbody tr:hover { background: #d2f5ef; }
+  </style>
+</head>
+<body>
+  <h1>T1 Timing Measurement</h1>
+  <p><strong>Mock Data</strong> · 테스트용 가상 데이터입니다. 실제 ECU 측정값이 아닙니다.</p>
+  <main>
+    <table>
+      <thead>
+        <tr><th>Task Name</th><th>Metric</th><th>Min</th><th>Max</th><th>Average</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Task_1ms_a</td><td>Period</td><td>0ms 940us 0ns</td><td>1ms 80us 0ns</td><td>1ms 10us 0ns</td></tr>
+        <tr><td>Task_1ms_a</td><td>Execution Time</td><td>0ms 180us 8000ns</td><td>0ms 210us 6000ns</td><td>0ms 200us 2000ns</td></tr>
+        <tr><td>Task_1ms_a</td><td>Response Time</td><td>0ms 370us 6000ns</td><td>0ms 430us 2000ns</td><td>0ms 400us 4000ns</td></tr>
+        <tr><td>Task_1ms_b</td><td>Period</td><td>0ms 800us 0ns</td><td>1ms 200us 0ns</td><td>1ms 0us 0ns</td></tr>
+        <tr><td>Task_1ms_b</td><td>Execution Time</td><td>0ms 160us 0ns</td><td>0ms 240us 0ns</td><td>0ms 200us 0ns</td></tr>
+        <tr><td>Task_1ms_b</td><td>Response Time</td><td>0ms 320us 0ns</td><td>0ms 480us 0ns</td><td>0ms 400us 0ns</td></tr>
+        <tr><td>Task_1ms_c</td><td>Period</td><td>0ms 750us 0ns</td><td>1ms 300us 0ns</td><td>0ms 780us 0ns</td></tr>
+        <tr><td>Task_1ms_c</td><td>Execution Time</td><td>0ms 150us 0ns</td><td>0ms 260us 0ns</td><td>0ms 250us 0ns</td></tr>
+        <tr><td>Task_1ms_c</td><td>Response Time</td><td>0ms 300us 0ns</td><td>0ms 520us 0ns</td><td>0ms 410us 2000ns</td></tr>
+        <tr><td>Task_5ms_a</td><td>Period</td><td>4ms 700us 0ns</td><td>5ms 400us 0ns</td><td>5ms 50us 0ns</td></tr>
+        <tr><td>Task_5ms_a</td><td>Execution Time</td><td>0ms 750us 2000ns</td><td>0ms 860us 4000ns</td><td>0ms 800us 8000ns</td></tr>
+        <tr><td>Task_5ms_a</td><td>Response Time</td><td>1ms 410us 0ns</td><td>1ms 620us 0ns</td><td>1ms 510us 5000ns</td></tr>
+        <tr><td>Task_5ms_b</td><td>Period</td><td>4ms 0us 0ns</td><td>6ms 0us 0ns</td><td>5ms 0us 0ns</td></tr>
+        <tr><td>Task_5ms_b</td><td>Execution Time</td><td>0ms 640us 0ns</td><td>0ms 960us 0ns</td><td>0ms 800us 0ns</td></tr>
+        <tr><td>Task_5ms_b</td><td>Response Time</td><td>1ms 200us 0ns</td><td>1ms 800us 0ns</td><td>1ms 500us 0ns</td></tr>
+        <tr><td>Task_5ms_c</td><td>Period</td><td>3ms 750us 0ns</td><td>6ms 500us 0ns</td><td>3ms 900us 0ns</td></tr>
+        <tr><td>Task_5ms_c</td><td>Execution Time</td><td>0ms 600us 0ns</td><td>1ms 40us 0ns</td><td>1ms 0us 0ns</td></tr>
+        <tr><td>Task_5ms_c</td><td>Response Time</td><td>1ms 120us 5000ns</td><td>1ms 950us 0ns</td><td>1ms 540us 5000ns</td></tr>
+        <tr><td>Task_10ms_a</td><td>Period</td><td>9ms 400us 0ns</td><td>10ms 800us 0ns</td><td>10ms 100us 0ns</td></tr>
+        <tr><td>Task_10ms_a</td><td>Execution Time</td><td>1ms 410us 0ns</td><td>1ms 620us 0ns</td><td>1ms 510us 5000ns</td></tr>
+        <tr><td>Task_10ms_a</td><td>Response Time</td><td>2ms 820us 0ns</td><td>3ms 240us 0ns</td><td>3ms 30us 0ns</td></tr>
+        <tr><td>Task_10ms_b</td><td>Period</td><td>8ms 0us 0ns</td><td>12ms 0us 0ns</td><td>10ms 0us 0ns</td></tr>
+        <tr><td>Task_10ms_b</td><td>Execution Time</td><td>1ms 200us 0ns</td><td>1ms 800us 0ns</td><td>1ms 500us 0ns</td></tr>
+        <tr><td>Task_10ms_b</td><td>Response Time</td><td>2ms 400us 0ns</td><td>3ms 600us 0ns</td><td>3ms 0us 0ns</td></tr>
+        <tr><td>Task_10ms_c</td><td>Period</td><td>7ms 500us 0ns</td><td>13ms 0us 0ns</td><td>7ms 800us 0ns</td></tr>
+        <tr><td>Task_10ms_c</td><td>Execution Time</td><td>1ms 120us 5000ns</td><td>1ms 950us 0ns</td><td>1ms 870us 5000ns</td></tr>
+        <tr><td>Task_10ms_c</td><td>Response Time</td><td>2ms 250us 0ns</td><td>3ms 900us 0ns</td><td>3ms 90us 0ns</td></tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
